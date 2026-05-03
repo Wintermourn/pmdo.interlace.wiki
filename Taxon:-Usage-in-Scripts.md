@@ -6,6 +6,8 @@
 Returns an iterator over all IDs in the tag
 ## `Tag:get(index: integer): string`
 Returns a specific identifier in the tag
+## `Tag:contains(identifier: string): boolean`
+Returns true if the ID is included in the tag
 ## `Tag:get_form(index: integer): (string, integer)?`
 > Only returns if the tag type is `Monster`.
 Returns a monster ID and form number in the tag
