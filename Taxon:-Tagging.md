@@ -79,3 +79,9 @@ To test data, you have several options depending on what you set the value of yo
 - Type Name: `string.contains`
 - Valid Data: `string`
 - Properties: `{ value: string }`
+### Contains Type
+Checks if data contains an entry with a type that matches what `class` would find.
+- Type Name: `contains`
+- Valid Data: `object[], List<object>`
+- Properties: `{ class: string }`
+- Example: [tms.json](../../components/taxon/examples/Data/Tags/origin/Item/tms.json)
