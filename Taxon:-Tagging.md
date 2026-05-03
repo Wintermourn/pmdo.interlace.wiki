@@ -84,4 +84,4 @@ Checks if data contains an entry with a type that matches what `class` would fin
 - Type Name: `contains`
 - Valid Data: `object[], List<object>`
 - Properties: `{ class: string }`
-- Example: [tms.json](../components/taxon/examples/Data/Tags/origin/Item/tms.json)
+- Example: [tms.json](components/taxon/examples/Data/Tags/origin/Item/tms.json)
