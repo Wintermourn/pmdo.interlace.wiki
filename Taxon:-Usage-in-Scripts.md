@@ -4,10 +4,20 @@
 # Tag Methods
 ## `Tag:iterate_keys(): (fun(): string)`
 Returns an iterator over all IDs in the tag
+## `Tag:get(index: integer): string`
+Returns a specific identifier in the tag
+## `Tag:get_form(index: integer): (string, integer)?`
+> Only returns if the tag type is `Monster`.
+Returns a monster ID and form number in the tag
+## `Tag:get_random_form(): (string, integer)?`
+> Only returns if the tag type is `Monster`.
+Returns a random monster ID and form number
 ## `Tag:get_random_identifier(): string`
 Returns a random ID in the tag
 ## `Tag:__tostring(): string`<br>`tostring(Tag)`
 Returns a string with details on the tag.
+## `Tag:__len(): integer`<br>`#Tag`
+Returns the number of entries in the tag.
 
 # Default Tags
 There are a few tags included with Taxon that are always generated.
