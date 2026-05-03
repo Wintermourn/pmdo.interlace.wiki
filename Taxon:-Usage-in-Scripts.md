@@ -6,7 +6,7 @@
 Returns an iterator over all IDs in the tag
 ## `Tag:get_random_identifier(): string`
 Returns a random ID in the tag
-## `Tag:__tostring(): string` (`tostring(Tag)`)
+## `Tag:__tostring(): string`<br>`tostring(Tag)`
 Returns a string with details on the tag.
 
 # Default Tags
