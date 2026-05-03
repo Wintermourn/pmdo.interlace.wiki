@@ -58,7 +58,8 @@ To test data, you have several options depending on what you set the value of yo
 
 # Reference
 ## Tests
-### String Prefix (`string.starts_with`)
+### String Prefix
+- Type Name: `string.starts_with`
 - Valid Data: `string`
 - Properties: `{ value: string }`
 - Example:
@@ -70,9 +71,11 @@ To test data, you have several options depending on what you set the value of yo
   }
 }]
 ```
-### String Suffix (`string.ends_with`)
+### String Suffix
+- Type Name: `string.ends_with`
 - Valid Data: `string`
 - Properties: `{ value: string }`
-### String Contains (`string.contains`)
+### String Contains
+- Type Name: `string.contains`
 - Valid Data: `string`
 - Properties: `{ value: string }`
