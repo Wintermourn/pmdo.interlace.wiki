@@ -89,4 +89,4 @@ Checks if data contains an entry with a type that matches what `class` would fin
 Checks if data has at least one entry or character
 - Type Name: `not_empty`
 - Valid Data: `string, object[], List<object>`
-- Example: [starter-element.lua](../tree/master/components/taxon/examples/Script/starter-element.lua)
+- Example: [starter-element.lua](../tree/master/components/taxon/examples/Script/taxon-examples/starter-element.lua)
