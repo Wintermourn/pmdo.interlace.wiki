@@ -90,3 +90,16 @@ Checks if data has at least one entry or character
 - Type Name: `not_empty`
 - Valid Data: `string, object[], List<object>`
 - Example: [starter-element.lua](../tree/master/components/taxon/examples/Script/taxon-examples/starter-element.lua)
+### Greater Than
+- Type Name: `greater_than`
+- Valid Data: `number`
+- Properties: `{ value: number }`
+- Example: [fills_belly.json](../tree/master/components/taxon/examples/Data/Tags/origin/Item/fills_belly.json)
+### Less Than
+- Type Name: `less_than`
+- Valid Data: `number`
+- Properties: `{ value: number }`
+### Is Not
+- Type Name: `not`
+- Valid Data: `string, number, boolean`
+- Properties: `{ value: string|number|boolean }`
