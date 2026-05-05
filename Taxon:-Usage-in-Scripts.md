@@ -1,5 +1,9 @@
-# Getting Tags
-`taxon.get_tag(type, id): Tag`
+# Global Functions
+## `taxon.get_tag(type, id): Tag`
+## `taxon.create_scan_method(type: string, required_properties: {[string]: type|{type: 'array', values: type}|Taxon.RequiredProperties}?, fn: fun(data, scan_info): boolean)`
+Adds a scan type to the system, with optional required properties.
+## `taxon:rebuild(force: boolean)`
+Reload all tags. If force is true, recreates every tag (may take a while).
 
 # Tag Methods
 ## `Tag:iterate_keys(): (fun(): string)`
