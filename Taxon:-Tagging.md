@@ -80,10 +80,10 @@ To test data, you have several options depending on what you set the value of yo
 - Valid Data: `string`
 - Properties: `{ value: string }`
 ### Contains Type
-Checks if data contains an entry with a type that matches what `class` would find.
+Checks if data contains an entry with a type that matches what `class` would find. If `value` is present, continues scanning the data for if it matches.
 - Type Name: `contains`
 - Valid Data: `object[], List<object>`
-- Properties: `{ class: string }`
+- Properties: `{ class: string, value: Scan }`
 - Example: [tms.json](../tree/master/components/taxon/examples/Data/Tags/origin/Item/tms.json)
 ### Not Empty
 Checks if data has at least one entry or character
