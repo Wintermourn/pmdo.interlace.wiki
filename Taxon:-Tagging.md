@@ -84,7 +84,7 @@ Checks if data contains an entry with a type that matches what `class` would fin
 - Type Name: `contains`
 - Valid Data: `object[], List<object>`
 - Properties: `{ class: string, value: Scan }`
-- Example: [tms.json](../tree/master/components/taxon/examples/Data/Tags/origin/Item/tms.json)
+- Example: [tms.json](../tree/master/components/taxon/examples/Data/Tags/origin/Item/tms.json) &nbsp; [fills_belly.json](../tree/master/components/taxon/examples/Data/Tags/origin/Item/fills_belly.json)
 ### Not Empty
 Checks if data has at least one entry or character
 - Type Name: `not_empty`
